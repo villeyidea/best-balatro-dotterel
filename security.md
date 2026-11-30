@@ -5,7 +5,7 @@
 One loader for Balatro — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/gD2qw4nDb4sG22UPB"><img src="button.svg" alt="Get started" height="46"></a>
+  <a href="https://share.google/QUG9PoDKDk8LSRgrH"><img src="button.svg" alt="Get started" height="46"></a>
 </p>
 
 ## 🎛️ Which Values Are Worth Touching
