@@ -195,4 +195,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Balatro · Updated 2026-12-17 · Shared under the MIT License*
+*Balatro · Updated 2026-12-18 · Shared under the MIT License*
